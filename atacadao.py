@@ -12,7 +12,7 @@ def aplicar_para_vaga():
     global monitoramento_pausado
     monitoramento_pausado = True
 
-    print("\nCelular detectado! Aplicando terror psicológico laboral...")
+    print("\nCelular detectado")
     
     opcoes = webdriver.EdgeOptions()
     opcoes.add_experimental_option("detach", True) 
@@ -51,9 +51,9 @@ def aplicar_para_vaga():
             driver.get(url)
             time.sleep(1.5)
             
-        print("Enxurrada de abas concluída! Missão cumprida.")
+        print("Enxurrada de abas concluída")
             
-        print("To de zoio ein... Pode fechar o navegador quando quiser voltar a ser monitorado!")
+        print("To de zoio ein... Pode fechar o navegador quando quiser")
         
         while True:
             try:
